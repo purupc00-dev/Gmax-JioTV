@@ -4,32 +4,32 @@
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=022ee3ddc167e918f005109cd3a0d38803d125c928bcf86b16b57da459e9e1f3
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=022ee3ddc167e918f005109cd3a0d38803d125c928bcf86b16b57da459e9e1f3","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=4a31d7b0b8f730fba5257848f17d5c85a0ccd258a34381bcddd2f84455ce7a31
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Plus_HD_BTS/WDVLive/*~hmac=4a31d7b0b8f730fba5257848f17d5c85a0ccd258a34381bcddd2f84455ce7a31","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1116" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Plus.png" group-title="Entertainment",Star Plus | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=6de4cd76f003f526633180a4445431ffad9eb7aa5c9727efe74b26e2200c93fd
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=6de4cd76f003f526633180a4445431ffad9eb7aa5c9727efe74b26e2200c93fd","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=9e80cba9e2f5443200e7e6aa986be015650e1a9a5e8ac61f7771c55a8ee646d2
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Plus_BTS/WDVLive/*~hmac=9e80cba9e2f5443200e7e6aa986be015650e1a9a5e8ac61f7771c55a8ee646d2","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Plus_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="931" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Bharat_HD.png" group-title="Entertainment",Star Bharat HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=4af7c3f1679c974a3e0c821f265e165c74b4a2d8558cc843970ed2736074e3df
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=4af7c3f1679c974a3e0c821f265e165c74b4a2d8558cc843970ed2736074e3df","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=5f67cdc636568ba5b631d0cb228e0973b2ce72563aa1d9c1540364bd5ec35a3b
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Bharat_HD_BTS/WDVLive/*~hmac=5f67cdc636568ba5b631d0cb228e0973b2ce72563aa1d9c1540364bd5ec35a3b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1127" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Bharat.png" group-title="Entertainment",Star Bharat | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=4826d7a4ee033d2534a7d0815e2b8512be3523588a7366fc4a3dc0ac09a8d879
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=4826d7a4ee033d2534a7d0815e2b8512be3523588a7366fc4a3dc0ac09a8d879","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=b65bf90f70bbe277f72258dbf903e85d82d9f7b6625d0da3924546c9596106ec
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Bharat_BTS/WDVLive/*~hmac=b65bf90f70bbe277f72258dbf903e85d82d9f7b6625d0da3924546c9596106ec","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Bharat_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="144" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ColorsHD.png" group-title="Entertainment",Colors HD | GmaxHub
@@ -75,48 +75,48 @@ https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=db7335104bac0b456a049bb15e2f0cd2dc68555c99aef2b46dd30581f1b035c0
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=db7335104bac0b456a049bb15e2f0cd2dc68555c99aef2b46dd30581f1b035c0","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=f9a654a840e0371ebb3094f2f81f01010255a2859ecb40f21c0e504b15c0af14
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTalkies_BTS/WDVLive/*~hmac=f9a654a840e0371ebb3094f2f81f01010255a2859ecb40f21c0e504b15c0af14","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkies_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1358" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeTalkiesHD.png" group-title="Marathi",Zee Talkies HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=83373d447315bcb2246e7e841208ed23cb9f9d30ec740284bdd7d17180101707
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=83373d447315bcb2246e7e841208ed23cb9f9d30ec740284bdd7d17180101707","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=dd1338732d8a02176b02788fe290d45b2bc579ecb680126f33092bd664cd256c
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/*~hmac=dd1338732d8a02176b02788fe290d45b2bc579ecb680126f33092bd664cd256c","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTalkiesHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="156" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_HD.png" group-title="Movies",Star Gold HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=cce55cd72b5c378384390cdea2ca6d160b42ed8850ce4cc374023b52be9d882b
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=cce55cd72b5c378384390cdea2ca6d160b42ed8850ce4cc374023b52be9d882b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=b57c3adeb6a87e61a12a7101d211bb27502bfd93747aa9bf4d75905309b0f4c7
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_HD_BTS/WDVLive/*~hmac=b57c3adeb6a87e61a12a7101d211bb27502bfd93747aa9bf4d75905309b0f4c7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1125" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold.png" group-title="Movies",Star Gold | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=6440e925844e34ee215bc03050b17ab4c683df15d59ddff68f492a6ee889ec8a
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=6440e925844e34ee215bc03050b17ab4c683df15d59ddff68f492a6ee889ec8a","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=065b34ae0d14987078d68afa0c24daaf9ad38a5e53ebd182b1896975dd183dfe
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_BTS/WDVLive/*~hmac=065b34ae0d14987078d68afa0c24daaf9ad38a5e53ebd182b1896975dd183dfe","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3096" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2_HD.png" group-title="Movies",Star Gold 2 HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=108450dc1e17dc44881f0f72556a585adb38250c30b435910795b8ce086fd396
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=108450dc1e17dc44881f0f72556a585adb38250c30b435910795b8ce086fd396","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=5c5e6770c5496620b59cc191865fe5ea32f97992c19cdad06b45d384bf204219
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/*~hmac=5c5e6770c5496620b59cc191865fe5ea32f97992c19cdad06b45d384bf204219","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1154" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_2.png" group-title="Movies",Star Gold 2 | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=021031bd4654909e3100283b54fc12e04746a7c12257685c499fb94f76d29056
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=021031bd4654909e3100283b54fc12e04746a7c12257685c499fb94f76d29056","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=ac176be55545de7a2e50409a348ab06f89883475ffb3ff02b2806b9d75ef45fd
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_2_BTS/WDVLive/*~hmac=ac176be55545de7a2e50409a348ab06f89883475ffb3ff02b2806b9d75ef45fd","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_2_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="164" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Travel_XP_HD.png" group-title="Lifestyle",Travelxp HD | GmaxHub
@@ -133,16 +133,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Travel_XP_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=29eb2de095ecce8f706a9c10422d59aae65bb53ff504912fb54d247c054b67c7
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=29eb2de095ecce8f706a9c10422d59aae65bb53ff504912fb54d247c054b67c7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=478ffe41690c67bcc879135d3f157e20ca2d0cf6c8f851c7678caafbf847e537
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeCinemaHD_BTS/WDVLive/*~hmac=478ffe41690c67bcc879135d3f157e20ca2d0cf6c8f851c7678caafbf847e537","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="484" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeCinema.png" group-title="Movies",Zee Cinema | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=61025323d94fab71543afd7799013ce90941bbfcbc78b4f27b1568c5168ff7e9
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=61025323d94fab71543afd7799013ce90941bbfcbc78b4f27b1568c5168ff7e9","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=95d56c947bdca04eaa9340b434f1c08d4b9b3d9ab31c27b77a7e2899e06b200d
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeCinema_BTS/WDVLive/*~hmac=95d56c947bdca04eaa9340b434f1c08d4b9b3d9ab31c27b77a7e2899e06b200d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinema_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="166" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNTelugu.png" group-title="Telugu",Cartoon Network Telugu | GmaxHub
@@ -159,16 +159,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/CNTelugu_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=895a1854d2b85fbf82812cecbee5bf4671b8cbcf4517ef1f38cda68f6425f6e7
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=895a1854d2b85fbf82812cecbee5bf4671b8cbcf4517ef1f38cda68f6425f6e7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=aa3076f8eec1e24b539636670c15255992e1731a5ab2e766e9919a2eeb9da0da
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTVHD_BTS/WDVLive/*~hmac=aa3076f8eec1e24b539636670c15255992e1731a5ab2e766e9919a2eeb9da0da","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTVHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1351" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTV.png" group-title="Entertainment",Zee TV | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=34d476863184d670a65889ddcdb740cf3cf85ead7b77b1dc9d90b07cc81e7d10
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=34d476863184d670a65889ddcdb740cf3cf85ead7b77b1dc9d90b07cc81e7d10","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=ab3db15d84dbd7d277a465c826981c4b82c38ccd1ba70d58ec170406ceedc2cc
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTV_BTS/WDVLive/*~hmac=ab3db15d84dbd7d277a465c826981c4b82c38ccd1ba70d58ec170406ceedc2cc","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTV_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="173" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Aaj_Tak.png" group-title="News",Aaj Tak | GmaxHub
@@ -235,16 +235,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/b4u_music/HLSPartner/index.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=ace39ffa87b05e01acdb46be11b6849086e742335d0b58faf20e66688db66b45
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=ace39ffa87b05e01acdb46be11b6849086e742335d0b58faf20e66688db66b45","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=7aedd85d7782d4240e51bed00a47ac59435eba957d74457886a1d8d772061658
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/AndPicturesHD_BTS/WDVLive/*~hmac=7aedd85d7782d4240e51bed00a47ac59435eba957d74457886a1d8d772061658","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/AndPicturesHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="185" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/AndPictures.png" group-title="Movies",& Pictures | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=fe8c0bf0e5b2865580806875a80ed095e03da4afae84b509c3cc06c7385809eb
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=fe8c0bf0e5b2865580806875a80ed095e03da4afae84b509c3cc06c7385809eb","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=375719e828182974064d09b7ee76d8d59e43ea9a2321d9f88ed42ff76a315de5
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/AndPictures_BTS/WDVLive/*~hmac=375719e828182974064d09b7ee76d8d59e43ea9a2321d9f88ed42ff76a315de5","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/AndPictures_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="190" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNBCAwaaz.png" group-title="Business News",CNBC Awaaz | GmaxHub
@@ -481,40 +481,40 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Jalsha_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=ec0e979f18a3f3260ac457730bad96ee0bab05d8dc3d69542aadeb1c7b575d3f
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=ec0e979f18a3f3260ac457730bad96ee0bab05d8dc3d69542aadeb1c7b575d3f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=307a5be83e005594af407f6d4980139d10c1eec05b1f8a2f8bf866d2255f424e
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Jalsha_BTS/WDVLive/*~hmac=307a5be83e005594af407f6d4980139d10c1eec05b1f8a2f8bf866d2255f424e","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Jalsha_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="336" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_HD.png" group-title="Marathi",Star Pravah HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=576684b855c252b87dec6e15541bec3c9bd3fa825e3473e876822285c8c4c74e
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=576684b855c252b87dec6e15541bec3c9bd3fa825e3473e876822285c8c4c74e","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=40afb019189557b36238b83b5eac2bb1bd65c87af9c309a68bd86e42f1e9edf1
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_HD_BTS/WDVLive/*~hmac=40afb019189557b36238b83b5eac2bb1bd65c87af9c309a68bd86e42f1e9edf1","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1121" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah.png" group-title="Marathi",Star Pravah | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=8d38dc1ae43858e76cebd290c9a9ca84015c14a6a38ff0984f9593cde4161f05
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=8d38dc1ae43858e76cebd290c9a9ca84015c14a6a38ff0984f9593cde4161f05","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=e42430a9bf785123a290cb0b4c76703f67b9f7affea4d87df63c89fba1e31297
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_BTS/WDVLive/*~hmac=e42430a9bf785123a290cb0b4c76703f67b9f7affea4d87df63c89fba1e31297","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3099" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture.png" group-title="Marathi",Star Pravah Picture | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=5ca801eeae36ad0c3f969b764e264ea1e43ee29e9af6472bdc05e95052e48762
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=5ca801eeae36ad0c3f969b764e264ea1e43ee29e9af6472bdc05e95052e48762","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=42c75bfb69d01b72f65f5357809e320b1d75e6537ff971aff8c5c48721a27a0f
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/*~hmac=42c75bfb69d01b72f65f5357809e320b1d75e6537ff971aff8c5c48721a27a0f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3100" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Pravah_Picture_HD.png" group-title="Marathi",Star Pravah Picture HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=53f522f3d7dada9d52162ea27f50a6967ed2674e5c799e2cb5cc5d7e4b8d87ef
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=53f522f3d7dada9d52162ea27f50a6967ed2674e5c799e2cb5cc5d7e4b8d87ef","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=00bbbc7642dc574adf20fc62f05871fa8784fe104d1426d8782792b0ae0d1d00
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/*~hmac=00bbbc7642dc574adf20fc62f05871fa8784fe104d1426d8782792b0ae0d1d00","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Pravah_Picture_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="368" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Vijay_HD.png" group-title="Tamil",Star Vijay HD | GmaxHub
@@ -531,8 +531,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Vijay_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=45e1c594860929da4695a3e1fd6b9ee8ff8873786dba80fd2335982d0d62215f
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=45e1c594860929da4695a3e1fd6b9ee8ff8873786dba80fd2335982d0d62215f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=5b7f1cd6b44071c74c906badb679cf87de3c0bfd154369ed5144bbb307465b25
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Vijay_BTS/WDVLive/*~hmac=5b7f1cd6b44071c74c906badb679cf87de3c0bfd154369ed5144bbb307465b25","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Vijay_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="370" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna_HD.png" group-title="Kannada", Star Suvarna HD | GmaxHub
@@ -549,8 +549,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Suvarna_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=82fa2fcb3dfae57401434a33a20ba9eeaa24320638130ad56633cef77c45fe8c
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=82fa2fcb3dfae57401434a33a20ba9eeaa24320638130ad56633cef77c45fe8c","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=161b6b2725805a088ee47d3649939a7974f49ccfd7747ac6bfd3b9a7e40feb45
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Suvarna_BTS/WDVLive/*~hmac=161b6b2725805a088ee47d3649939a7974f49ccfd7747ac6bfd3b9a7e40feb45","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Suvarna_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="383" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Times_NOW.png" group-title="English",Times NOW | GmaxHub
@@ -697,24 +697,24 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Wion_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=33ac9f9a9cdd5d071cc956467b0b08f5d4d902b77f9737421b3f3e1155c9f6d1
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=33ac9f9a9cdd5d071cc956467b0b08f5d4d902b77f9737421b3f3e1155c9f6d1","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=76185b86f972f5acbf80bc6a3e4b2001c6ed7ddd58ef93595cb46b83c7a640de
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeCinemalu_BTS/WDVLive/*~hmac=76185b86f972f5acbf80bc6a3e4b2001c6ed7ddd58ef93595cb46b83c7a640de","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemalu_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="414" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeYuva.png" group-title="Marathi",Zee Yuva | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=a72abf0981e1a036d85fd6f609c5088e5b11d2719f5d695e0bdd31dd14086c51
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=a72abf0981e1a036d85fd6f609c5088e5b11d2719f5d695e0bdd31dd14086c51","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=dffd517136ebd1866ec0f93bb9713a492e7f843e70575283e96b762ed6ffb88c
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeYuva_BTS/WDVLive/*~hmac=dffd517136ebd1866ec0f93bb9713a492e7f843e70575283e96b762ed6ffb88c","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeYuva_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="415" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmolCinema.png" group-title="Movies",Zee Anmol Cinema | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=1ebb957576c7e834402061ff02171ad2f69c426a8a33cc8219c26848f97b015f
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=1ebb957576c7e834402061ff02171ad2f69c426a8a33cc8219c26848f97b015f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=b4d42dac1052772ab95de01f82ec9c56e39763265d51dff0e6be074a71a192e5
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/*~hmac=b4d42dac1052772ab95de01f82ec9c56e39763265d51dff0e6be074a71a192e5","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmolCinema_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="417" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/J_Movies.png" group-title="Tamil",J Movies | GmaxHub
@@ -810,32 +810,32 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=370fa6a8244a9581e81d58c046796809e30c60050a5d05521395e5077bb72d07
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=370fa6a8244a9581e81d58c046796809e30c60050a5d05521395e5077bb72d07","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=b7307872307ebbdbac2c68c6ef71c80620bcd832f95044f7c57d40ab0afc9973
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Asianet_BTS/WDVLive/*~hmac=b7307872307ebbdbac2c68c6ef71c80620bcd832f95044f7c57d40ab0afc9973","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="445" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathi.png" group-title="Marathi",Zee Marathi | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=5eb6e6b5a205a1fa4b05818d51d3312d6e14e138cfcc5705beeb5afc96f08ab5
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=5eb6e6b5a205a1fa4b05818d51d3312d6e14e138cfcc5705beeb5afc96f08ab5","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=f32b43ffa49499d3733888783f53b77290e3811011cd1f1b07bc1a70d3a5f50f
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeMarathi_BTS/WDVLive/*~hmac=f32b43ffa49499d3733888783f53b77290e3811011cd1f1b07bc1a70d3a5f50f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathi_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1360" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeMarathiHD.png" group-title="Marathi",Zee Marathi HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=c6eabbc1568d05494fe4afcf6965284e32c4b75a1c6278da9f13a0537863c403
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=c6eabbc1568d05494fe4afcf6965284e32c4b75a1c6278da9f13a0537863c403","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=cd0e83140c4ba2531647a9a9f46345cdff4a4167524f4c20f0bf737427f235d2
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeMarathiHD_BTS/WDVLive/*~hmac=cd0e83140c4ba2531647a9a9f46345cdff4a4167524f4c20f0bf737427f235d2","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeMarathiHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1326" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Marathi_SD.png" group-title="Marathi",Colors Marathi | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=fcb3e347d86e2af8ab27449545bc039333786d2f8250c85ee9e75e5e351cdd5f
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=fcb3e347d86e2af8ab27449545bc039333786d2f8250c85ee9e75e5e351cdd5f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=fe28c832cb13f602b3ac36a3f8204cc6e041785c37243d38b6cada5586583dd6
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/*~hmac=fe28c832cb13f602b3ac36a3f8204cc6e041785c37243d38b6cada5586583dd6","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Colors_Marathi_SD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="755" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Marathi_HD.png" group-title="Marathi",Colors Marathi HD | GmaxHub
@@ -902,8 +902,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Asianet_Movies_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=eaef70e7dfa61e4caefcbe26c8d4f69c4d8ac8bcd4da923fcdc81cc5066c8d93
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=eaef70e7dfa61e4caefcbe26c8d4f69c4d8ac8bcd4da923fcdc81cc5066c8d93","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=770b2119def043e034a93b60e074ef61f024e6d288fe82435f650828bbe5a024
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Asianet_Movies_BTS/WDVLive/*~hmac=770b2119def043e034a93b60e074ef61f024e6d288fe82435f650828bbe5a024","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Asianet_Movies_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="463" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DiscoveryHDEng.png" group-title="Infotainment",Discovery HD English | GmaxHub
@@ -980,16 +980,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sony_SAB_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046341~exp=1796067941~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=0492b556e1504d0afefcceab3daa6ee60754c1241cf57b0f27c8095024e79cf3
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046341~exp=1796067941~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=0492b556e1504d0afefcceab3daa6ee60754c1241cf57b0f27c8095024e79cf3","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101825~exp=1796123425~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=b5511fa39cfeee41645f5130759446219940afa8feb716bf01dbbb353ab2ad3f
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101825~exp=1796123425~acl=/bpk-tv/AndTVHD_BTS/WDVLive/*~hmac=b5511fa39cfeee41645f5130759446219940afa8feb716bf01dbbb353ab2ad3f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/AndTVHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="473" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeAnmol.png" group-title="Entertainment",Anmol TV | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=68384fb75ffe145c25240200b787043417187bf6a55e5a625733073d3ca6a67f
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=68384fb75ffe145c25240200b787043417187bf6a55e5a625733073d3ca6a67f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=061390ab8ec9a1bcb2926ce09035d582cf5b4571e3bdadf846569f8c4768c883
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeAnmol_BTS/WDVLive/*~hmac=061390ab8ec9a1bcb2926ce09035d582cf5b4571e3bdadf846569f8c4768c883","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAnmol_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="474" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPAL.png" group-title="Entertainment",Sony Pal | GmaxHub
@@ -1065,16 +1065,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SonyMAX2_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=c91e04895b7d353a6f4b42987a68b0830492d6540b6454037ac1fbc7039caa35
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=c91e04895b7d353a6f4b42987a68b0830492d6540b6454037ac1fbc7039caa35","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=c02ef7db83a8e3b67571c3db0a30ec4830be19d7f765306ba4ef210f20253aec
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeBollywood_BTS/WDVLive/*~hmac=c02ef7db83a8e3b67571c3db0a30ec4830be19d7f765306ba4ef210f20253aec","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBollywood_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="488" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeAction.png" group-title="Movies",Zee Action | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=b5d73aa8dd3b2d299dd3c89d0c8122aa0d0f8cea20dea66a23443ffb27233060
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=b5d73aa8dd3b2d299dd3c89d0c8122aa0d0f8cea20dea66a23443ffb27233060","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=8f6538154354afa1eb5d2823b6302f01f33a30f2a42e36b12964378a01239129
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeAction_BTS/WDVLive/*~hmac=8f6538154354afa1eb5d2823b6302f01f33a30f2a42e36b12964378a01239129","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeAction_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="489" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/CNBCTV18.png" group-title="English",CNBC TV18 | GmaxHub
@@ -1761,8 +1761,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/DD_Kisan_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=4cdd46f76cc9d10ef8e52c8a48183fbd064958a004e26189f42ff98353fce602
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=4cdd46f76cc9d10ef8e52c8a48183fbd064958a004e26189f42ff98353fce602","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=ede11fd27ab0bb6d7e6f74e35d85149ebd92889184dbfca374ca75d3a2526653
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeZing_BTS/WDVLive/*~hmac=ede11fd27ab0bb6d7e6f74e35d85149ebd92889184dbfca374ca75d3a2526653","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZing_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="587" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/9xm.png" group-title="Music",9XM | GmaxHub
@@ -2059,16 +2059,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Prag_News_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=fe7915e56d34979a4def0af59c414b5d049eb078192a520f3834e8e4c527b94b
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=fe7915e56d34979a4def0af59c414b5d049eb078192a520f3834e8e4c527b94b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=c8a78800bfc2f7069deb5c2a7f6a67cf133dade746ec18565b4d3c85afc1f1b5
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeBanglaHD_BTS/WDVLive/*~hmac=c8a78800bfc2f7069deb5c2a7f6a67cf133dade746ec18565b4d3c85afc1f1b5","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBanglaHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="625" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeBangla.png" group-title="Bengali",Zee Bangla | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=4f87f40ead97d0adab077d9af5659ec5c3f31ef661f1c4ef79ec057075c2c8c7
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=4f87f40ead97d0adab077d9af5659ec5c3f31ef661f1c4ef79ec057075c2c8c7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=f8c4f9be4244291928db17a0283bbc9b82dfbf1ad8b1adfe6d1f6293cf133e81
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeBangla_BTS/WDVLive/*~hmac=f8c4f9be4244291928db17a0283bbc9b82dfbf1ad8b1adfe6d1f6293cf133e81","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBangla_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="626" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Suvarna_News.png" group-title="Kannada",Suvarna News | GmaxHub
@@ -2095,8 +2095,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News18AssamNE_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=c90ef1f35684e658da6ba682a353f7f8392034e06de62a1e082bcff9af779c47
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=c90ef1f35684e658da6ba682a353f7f8392034e06de62a1e082bcff9af779c47","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=932824c4a7eca3037643ce49fcff487aee991b501fea227edff77f34f2635ae9
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTamil_BTS/WDVLive/*~hmac=932824c4a7eca3037643ce49fcff487aee991b501fea227edff77f34f2635ae9","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamil_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="631" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/MBC.png" group-title="Odia",MBC | GmaxHub
@@ -2163,8 +2163,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/North_East_Live_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=6d8470d12175e5efda2c0c45cbe9ddbce1da5c53dc8907cceb12c93aa229682b
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=6d8470d12175e5efda2c0c45cbe9ddbce1da5c53dc8907cceb12c93aa229682b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=a9be81afc3c3435c2a6920c80393aca291c215fdf0396c50db2c1851287a0974
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeTelugu_BTS/WDVLive/*~hmac=a9be81afc3c3435c2a6920c80393aca291c215fdf0396c50db2c1851287a0974","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTelugu_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="639" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Ramdhenu.png" group-title="Assamese",Ramdhenu | GmaxHub
@@ -2541,16 +2541,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News_Time_TV_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=8488b102a12e18bf5ef9d7aadcee06513b22ae0f27a65f68e9bc575f95d6148a
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=8488b102a12e18bf5ef9d7aadcee06513b22ae0f27a65f68e9bc575f95d6148a","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=c6057e12ae869089cc3fd8b89676b5a5d238326534d347efd0fd420d6819f0ec
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeKannadaHD_BTS/WDVLive/*~hmac=c6057e12ae869089cc3fd8b89676b5a5d238326534d347efd0fd420d6819f0ec","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannadaHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="689" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeeKannada.png" group-title="Kannada",Zee Kannada | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=fb425ed40f7b8cee4c8dfb70ce43e6c86fad3986a8b1408c7432cd44ff8b93e8
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=fb425ed40f7b8cee4c8dfb70ce43e6c86fad3986a8b1408c7432cd44ff8b93e8","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=b551286be39dc8ec55e5c9c0b879fef0e43b7c352bf16c9877a98f7522d2134b
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeKannada_BTS/WDVLive/*~hmac=b551286be39dc8ec55e5c9c0b879fef0e43b7c352bf16c9877a98f7522d2134b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKannada_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="690" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_Bangla.png" group-title="Bengali",DD Bangla | GmaxHub
@@ -2814,8 +2814,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nepal_one_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=59dc6d49f0d07921c06e7406dac414e662127917dcc4d7b4cb039b7553db4273
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=59dc6d49f0d07921c06e7406dac414e662127917dcc4d7b4cb039b7553db4273","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=6a7cbf00e2c5c3d10db1926a8dbbb6984e9b302c910e91dad2988d686a2d7a4f
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeSarthak_BTS/WDVLive/*~hmac=6a7cbf00e2c5c3d10db1926a8dbbb6984e9b302c910e91dad2988d686a2d7a4f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeSarthak_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="723" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Amrita_TV.png" group-title="Malayalam",Amrita TV | GmaxHub
@@ -3062,8 +3062,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Colors_Kannada_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=37698e8b335a842f14035484d5f77db0442bfddf70b07bcffe4ee24010d1c4e7
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=37698e8b335a842f14035484d5f77db0442bfddf70b07bcffe4ee24010d1c4e7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=f9b32d4c70c72db9366f59b6dcfd2faf97cf617e0be5385b317026f5a29744ac
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Maa_Movies_HD_BTS/WDVLive/*~hmac=f9b32d4c70c72db9366f59b6dcfd2faf97cf617e0be5385b317026f5a29744ac","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Movies_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="762" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/SonyPIX.png" group-title="English",Sony Pix HD | GmaxHub
@@ -4829,24 +4829,24 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Maa_HD_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=74e8523eefacb02f6c299bbfeef784d99844ad9e7bcf4423d48aeb6a67f94862
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=74e8523eefacb02f6c299bbfeef784d99844ad9e7bcf4423d48aeb6a67f94862","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=e8fecec92f7dd0150ddf302de69bd6827580f3a3bf2442ed7779d9383b44e2ed
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Maa_BTS/WDVLive/*~hmac=e8fecec92f7dd0150ddf302de69bd6827580f3a3bf2442ed7779d9383b44e2ed","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Maa_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1119" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Select.png" group-title="Movies",Star Gold Select | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=d35f6b3dbf7af9bf91dae3be34567aad60785d5eebc1ba6588c632db5964eaeb
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=d35f6b3dbf7af9bf91dae3be34567aad60785d5eebc1ba6588c632db5964eaeb","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=1e3c221b0f25216bc836553fa2eb319e6dfd33318baf6ccbde444903969aca77
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_Select_BTS/WDVLive/*~hmac=1e3c221b0f25216bc836553fa2eb319e6dfd33318baf6ccbde444903969aca77","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1113" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Star_Gold_Select_HD.png" group-title="Movies",Star Gold Select HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=36703dd6f91007c7ca7abbbc079bd857c8f5f994a459b6ccfce5ee0cc75ff1d6
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=36703dd6f91007c7ca7abbbc079bd857c8f5f994a459b6ccfce5ee0cc75ff1d6","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=a210fdf06cbaaaf30ea63dfd299fb9691459fdc8034eff891e45c10cca5b1e89
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/*~hmac=a210fdf06cbaaaf30ea63dfd299fb9691459fdc8034eff891e45c10cca5b1e89","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Gold_Select_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3543" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/blywcm.png" group-title="Movies",Eros Universe Bollywood Cinema | GmaxHub
@@ -4871,16 +4871,16 @@ https://eros-entrtnmnt.cdn.runn.tv/eros/stream/ersent/playlist.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=d54b026da67f638141438dbefb79b2787a57f9f6aeeb5d56cc2af5b80b8788e3
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=d54b026da67f638141438dbefb79b2787a57f9f6aeeb5d56cc2af5b80b8788e3","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=dd459528974abe59addf1e2a29dfb9ccd9fcaf4faa4ef2c3c69384b8ccd0755d
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Movies_BTS/WDVLive/*~hmac=dd459528974abe59addf1e2a29dfb9ccd9fcaf4faa4ef2c3c69384b8ccd0755d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1129" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Maa_Music.png" group-title="Telugu",Star Maa Music | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=720d54e7e6322022ca4fe7727ab96fa675e06cf02b635af49109d7c2bdd80b7b
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=720d54e7e6322022ca4fe7727ab96fa675e06cf02b635af49109d7c2bdd80b7b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=8d3948c6dc10e053623951ceda6a53811c75a1a3175ebc843fdd41770f8c8113
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Maa_Music_BTS/WDVLive/*~hmac=8d3948c6dc10e053623951ceda6a53811c75a1a3175ebc843fdd41770f8c8113","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Music_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="001" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/36/Dangalv2.png" group-title="Entertainment",Dangal | GmaxHub
@@ -4911,8 +4911,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Star_Utsav_Movies_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=fbf3e333fa02bc21d3e3f3abf754eb6edd654a94d0662eb4b144e8151e4d43a1
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=fbf3e333fa02bc21d3e3f3abf754eb6edd654a94d0662eb4b144e8151e4d43a1","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=3b125b7c8e3970135c35862f1b32d8566292ddb1cc48d5f90d29b7f38262fc49
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Maa_Gold_BTS/WDVLive/*~hmac=3b125b7c8e3970135c35862f1b32d8566292ddb1cc48d5f90d29b7f38262fc49","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Maa_Gold_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1139" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Asianet_Plus.png" group-title="Malayalam",Asianet Plus | GmaxHub
@@ -5606,16 +5606,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Sonic_Marathi_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=7b5c88c6b54a875d08692c5df84487926e951de2999202c61b8e99bffe095553
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=7b5c88c6b54a875d08692c5df84487926e951de2999202c61b8e99bffe095553","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=801bf29e0cdd4db17f501ba163b92a9dbf97f1825343e63d8414788a06fadc1d
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeTeluguHD_BTS/WDVLive/*~hmac=801bf29e0cdd4db17f501ba163b92a9dbf97f1825343e63d8414788a06fadc1d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTeluguHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1356" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZeeTamilHD.png" group-title="Tamil",Zee Tamil HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=355a4504633a84112476ef53fc88a744db2617b496ec6feb9459633e61744195
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=355a4504633a84112476ef53fc88a744db2617b496ec6feb9459633e61744195","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=199e2a3437c0f31b2d41979e165fbeef028a18aae181cd9b8756a88aee3c891a
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeTamilHD_BTS/WDVLive/*~hmac=199e2a3437c0f31b2d41979e165fbeef028a18aae181cd9b8756a88aee3c891a","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeTamilHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1359" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/BigMagic.png" group-title="Entertainment",Big Magic | GmaxHub
@@ -5632,8 +5632,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/BigMagic_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=81593ef85ea665761f4e9f347cc141b026939c2480eca962f50b7d5240f95abb
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046339~exp=1796067939~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=81593ef85ea665761f4e9f347cc141b026939c2480eca962f50b7d5240f95abb","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=6f7eeaadf481e556ce196d548624060abbd41c51be4b88f795f0055a7d4034f2
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101822~exp=1796123422~acl=/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/*~hmac=6f7eeaadf481e556ce196d548624060abbd41c51be4b88f795f0055a7d4034f2","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeCinemaluHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1369" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Colors_Bangla_SD.png" group-title="Bengali",Colors Bangla | GmaxHub
@@ -6509,8 +6509,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/News_State_MPCG_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=21107127257e9ec033dcedee4231ec13c641ba4b1e29a30d9c1853193c95cb7e
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=21107127257e9ec033dcedee4231ec13c641ba4b1e29a30d9c1853193c95cb7e","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=b4f5ac8e9c5e89e0f60f92878a2981e6f6b1e30793920b438d531e818734c495
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeKeralamHD_BTS/WDVLive/*~hmac=b4f5ac8e9c5e89e0f60f92878a2981e6f6b1e30793920b438d531e818734c495","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeKeralamHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1643" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Harvest_TV_24x7.png" group-title="Malayalam",Harvest TV 24x7 | GmaxHub
@@ -6597,8 +6597,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Rongeen_TV_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=522997325f42ff5c7ba135002f076aca040c9fe580f39c1a897afb9f0fdc93fa
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=522997325f42ff5c7ba135002f076aca040c9fe580f39c1a897afb9f0fdc93fa","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=b7396f1d39b04d2abca79f75df1602594a95149717905a7117f3d305579952da
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/AndXploreHD_BTS/WDVLive/*~hmac=b7396f1d39b04d2abca79f75df1602594a95149717905a7117f3d305579952da","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/AndXploreHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1669" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Sun_Bangla.png" group-title="Bengali",Sun Bangla | GmaxHub
@@ -6625,8 +6625,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/C_News_Bharat_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=595a70f169d58f1dba476f9ff0f9f0340897ff29388c33ed762e41f5d1c9277d
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=595a70f169d58f1dba476f9ff0f9f0340897ff29388c33ed762e41f5d1c9277d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=744838d9f8c639c2471dec42983ba9ed47697a67b371af4c15e54bb9e5118e4a
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeClassicSD_BTS/WDVLive/*~hmac=744838d9f8c639c2471dec42983ba9ed47697a67b371af4c15e54bb9e5118e4a","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeClassicSD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="8001" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/b/b8/Goldmines_Bollywood.jpg" group-title="Movies",Goldmines Bollywood | GmaxHub
@@ -6798,16 +6798,16 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Hornbill_TV_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=1c840dffc92272f0939f8ecedd79e57016ed4ce05628f439ccaf879a4459d972
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=1c840dffc92272f0939f8ecedd79e57016ed4ce05628f439ccaf879a4459d972","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=0ece72ea29ad53b7b5f472ac835701e94409b4894ca50a52db2bce2700ceaf51
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeeBiskope_BTS/WDVLive/*~hmac=0ece72ea29ad53b7b5f472ac835701e94409b4894ca50a52db2bce2700ceaf51","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeBiskope_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1746" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/ZeePowerHD.png" group-title="Kannada",Zee Power HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=1fec6870e8ccb3de0fa6e9c4d7a1b3a3161f054d6e684377b66af976da59765d
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=1fec6870e8ccb3de0fa6e9c4d7a1b3a3161f054d6e684377b66af976da59765d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=eb94532b3944d2ef21bcf50a1a1ebfc361db599f106f22921350f42c0ee30775
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeePowerHD_BTS/WDVLive/*~hmac=eb94532b3944d2ef21bcf50a1a1ebfc361db599f106f22921350f42c0ee30775","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePowerHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1747" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/India_News_Gujarat.png" group-title="Gujarati",India News Gujarat | GmaxHub
@@ -6824,8 +6824,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/India_News_Gujarat_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=6c4119e41c566617b0699d952d8d54bf9d460696545106a5e80d835471c45578
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=6c4119e41c566617b0699d952d8d54bf9d460696545106a5e80d835471c45578","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=f8da8b95ca87a592bbe276d8e973a283a389984ed4d74017f1a56a0121fa885e
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101818~exp=1796123418~acl=/bpk-tv/ZeePunjabi_BTS/WDVLive/*~hmac=f8da8b95ca87a592bbe276d8e973a283a389984ed4d74017f1a56a0121fa885e","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeePunjabi_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1754" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Surya_Movies.png" group-title="Malayalam",Sun Surya Movies | GmaxHub
@@ -7431,192 +7431,192 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tdijwiga2k/out/v1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=c021cbb4214d4bff6084395711ada5b50cc16f8822c5a8699ac6bc3010d62f82
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=c021cbb4214d4bff6084395711ada5b50cc16f8822c5a8699ac6bc3010d62f82","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=ecdff08758369f3c29ca71993ced7851aa2a8331d59bc45850bbfa187a708c5d
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/*~hmac=ecdff08758369f3c29ca71993ced7851aa2a8331d59bc45850bbfa187a708c5d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_1_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1123" tvg-logo="https://img.media.jio.com/tvpimages/13/82/301994_1749664069587_l_medium.jpg" group-title="Sports",Star Sports Select 1 | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=2f594e9d9d8b0a6563ec2b23c6f3c2bc8ce15263a5648e8b470e82444abee179
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=2f594e9d9d8b0a6563ec2b23c6f3c2bc8ce15263a5648e8b470e82444abee179","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=cd6d2b0d787878a5d2f2d39b29daaf55a27a0abe0577e7390f960a6b386e6dcb
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_Select_1_BTS/WDVLive/*~hmac=cd6d2b0d787878a5d2f2d39b29daaf55a27a0abe0577e7390f960a6b386e6dcb","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_1_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="461" tvg-logo="https://img.media.jio.com/tvpimages/98/79/302114_1749665414817_l_medium.jpg" group-title="Sports",Star Sports Select 2 HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=54cb23bc2c7495194c3bae6f2c2d80a042af7d67b0416e368f64286c7171864f
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=54cb23bc2c7495194c3bae6f2c2d80a042af7d67b0416e368f64286c7171864f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=f06dffddb06c3872d72dacbac5ed43a19dda1ea294ebc252e6fdc42ac5a0260d
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/*~hmac=f06dffddb06c3872d72dacbac5ed43a19dda1ea294ebc252e6fdc42ac5a0260d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_HD_2_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1114" tvg-logo="https://img.media.jio.com/tvpimages/98/48/301989_1749664475828_l_medium.jpg" group-title="Sports",Star Sports Select 2 | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=f714e852372fc5a9380a4b698a17c553ebfc325338e45808e6bfb70bc51c3a49
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=f714e852372fc5a9380a4b698a17c553ebfc325338e45808e6bfb70bc51c3a49","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=67896b374e1fbb35d74f4a415f7a6bf5288123bea4c279d8018785b4095ac654
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_Select_2_BTS/WDVLive/*~hmac=67896b374e1fbb35d74f4a415f7a6bf5288123bea4c279d8018785b4095ac654","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_Select_2_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1106" tvg-logo="https://img.media.jio.com/tvpimages/76/32/301981_1749665664018_l_medium.jpg" group-title="Sports",Star Sports 1 HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=284c96ac4196700e0562a980075420fa7646db2e5e6b8d4cd6caa280c581f5e4
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=284c96ac4196700e0562a980075420fa7646db2e5e6b8d4cd6caa280c581f5e4","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=4bedab163579e90233575c7c841b39e108491fe07546bd5a42fb2f654a5da37d
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_HD1_BTS/WDVLive/*~hmac=4bedab163579e90233575c7c841b39e108491fe07546bd5a42fb2f654a5da37d","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1142" tvg-logo="https://img.media.jio.com/tvpimages/56/92/302115_1749665579801_l_medium.jpg" group-title="Sports",Star Sports 1 | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=f2c4aafcdcd6e66f6a10ef006e9cfe34ae4627fe460beba6b790b717bafa3525
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=f2c4aafcdcd6e66f6a10ef006e9cfe34ae4627fe460beba6b790b717bafa3525","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=541e667ff7e488332db77f9f96b8e07bf900d31882a56a715a73af943462363a
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_BTS/WDVLive/*~hmac=541e667ff7e488332db77f9f96b8e07bf900d31882a56a715a73af943462363a","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1108" tvg-logo="https://img.media.jio.com/tvpimages/5/6/301982_1749665314605_l_medium.jpg" group-title="Sports",Star Sports 1 HD Hindi | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=0d64b646397e0a3184e18b7313c5c947af6b64535a82648f405a474364550c5b
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=0d64b646397e0a3184e18b7313c5c947af6b64535a82648f405a474364550c5b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=2fa776a965019fc73cec99d7d272c23ea1a321e2d0ac5e4f7f495bfd44d43053
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/*~hmac=2fa776a965019fc73cec99d7d272c23ea1a321e2d0ac5e4f7f495bfd44d43053","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD1_Hindi_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="362" tvg-logo="https://img.media.jio.com/tvpimages/13/81/302112_1749665154709_l_medium.jpg" group-title="Sports",Star Sports 1 Hindi | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=a6235a823db604a0de05a9c8561f35b64007455fcaf4fd042c4e01f43e5a7cb0
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=a6235a823db604a0de05a9c8561f35b64007455fcaf4fd042c4e01f43e5a7cb0","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=fc70549b564ac91b308669a3b072ea82a17d06852376a25699f6958ebd0f3dbe
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/*~hmac=fc70549b564ac91b308669a3b072ea82a17d06852376a25699f6958ebd0f3dbe","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Hindi_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1109" tvg-logo="https://img.media.jio.com/tvpimages/41/51/301983_1749666169105_l_medium.jpg" group-title="Sports",Star Sports 2 HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=4faf40188c09cdfaea156fc0592529ede600361ed7bf83b8ebdcde746eb2f162
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=4faf40188c09cdfaea156fc0592529ede600361ed7bf83b8ebdcde746eb2f162","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=d908f013eed3936c16ae2d77115fef6ac325a29379ec98bcfa2a8ce51107d1cb
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_HD2_BTS/WDVLive/*~hmac=d908f013eed3936c16ae2d77115fef6ac325a29379ec98bcfa2a8ce51107d1cb","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_HD2_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1141" tvg-logo="https://img.media.jio.com/tvpimages/11/30/302116_1749666029079_l_medium.jpg" group-title="Sports",Star Sports 2 | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=32146dc57eb575c8ecbc14bf4c9be46579efb946d71c75f098f1826d19c591c2
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=32146dc57eb575c8ecbc14bf4c9be46579efb946d71c75f098f1826d19c591c2","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=d8f418122301ef86b862725358e5f2a9ada559e1ead2c0f8777b98c637fcc39e
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_2_BTS/WDVLive/*~hmac=d8f418122301ef86b862725358e5f2a9ada559e1ead2c0f8777b98c637fcc39e","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1984" tvg-logo="https://img.media.jio.com/tvpimages/56/36/301229_1760688472627_l_medium.jpg" group-title="Sports",Star Sports 2 Hindi HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=1ad3e92187b7a9cae1a78549ab6039780db4ecf793e9fb9bd8516a3d8f9e89d0
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=1ad3e92187b7a9cae1a78549ab6039780db4ecf793e9fb9bd8516a3d8f9e89d0","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101819~exp=1796123419~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=0d7f475bbf27c3d7f3e73669c39683028223024145516aaf9b148cbeb53ccc53
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101819~exp=1796123419~acl=/bpk-tv/StarSportsHD2Hin_BTS/WDVLive/*~hmac=0d7f475bbf27c3d7f3e73669c39683028223024145516aaf9b148cbeb53ccc53","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/StarSportsHD2Hin_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1985" tvg-logo="https://img.media.jio.com/tvpimages/57/17/302124_1760690003311_l_medium.jpg" group-title="Sports",Star Sports 2 Hindi | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=92aab9ffb1083e07f6b28404e7f86b67bd6807084cb5f6510c00f9d6388c81a7
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=92aab9ffb1083e07f6b28404e7f86b67bd6807084cb5f6510c00f9d6388c81a7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=8f48c4c576b79a43ddcdaac7b084f642924b470712abe568ea5a38670b4c682b
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/StarSports2Hin_BTS/WDVLive/*~hmac=8f48c4c576b79a43ddcdaac7b084f642924b470712abe568ea5a38670b4c682b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Hin_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1389" tvg-logo="https://img.media.jio.com/tvpimages/78/2/302117_1749666092192_l_medium.jpg" group-title="Sports",Star Sports 3 | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=10dce9fc81007bad2c741565659c941cc65b18470713236ab1c8e226263dd193
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=10dce9fc81007bad2c741565659c941cc65b18470713236ab1c8e226263dd193","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=2a5ec53cd2e0c9ebfdd4e2f8d11de30189730161d08cd058151a4f5a152bbc51
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_3_BTS/WDVLive/*~hmac=2a5ec53cd2e0c9ebfdd4e2f8d11de30189730161d08cd058151a4f5a152bbc51","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_3_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3277" tvg-logo="https://img.media.jio.com/tvpimages/19/19/302122_1749662923298_l_medium.jpg" group-title="Sports",Star Sports 1 Tamil HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=0d96d8dc8e41165364e61af5f81232e20d9600dc040c390680ce2e112922fb4f
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=0d96d8dc8e41165364e61af5f81232e20d9600dc040c390680ce2e112922fb4f","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=dc735de3dccababbd9c01b96aaa7dac83606c0eac565fdb364801031c51712fd
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/*~hmac=dc735de3dccababbd9c01b96aaa7dac83606c0eac565fdb364801031c51712fd","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Tamil_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1124" tvg-logo="https://img.media.jio.com/tvpimages/69/73/301995_1749664384503_l_medium.jpg" group-title="Sports",Star Sports 1 Tamil | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=b2c1d72b3eb87bf72b672aa2f3d8464590c5915cce83df6b94c5d8b14ee680c0
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=b2c1d72b3eb87bf72b672aa2f3d8464590c5915cce83df6b94c5d8b14ee680c0","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=fde20c7210dc5f20c645210a91c4bcae47d101641a40f0dfa0b28ca4cab64cda
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/*~hmac=fde20c7210dc5f20c645210a91c4bcae47d101641a40f0dfa0b28ca4cab64cda","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Tamil_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3278" tvg-logo="https://img.media.jio.com/tvpimages/19/57/302123_1749663029798_l_medium.jpg" group-title="Sports",Star Sports 1 Telugu HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=e22ae1505b3da4298ac659371bdd9e72b465d98f413031fc500059623bde8d24
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=e22ae1505b3da4298ac659371bdd9e72b465d98f413031fc500059623bde8d24","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=e8fc3026edac2ffc3d8a84d34de4ce8e3b3b64f61279335e241189f3d5eba34c
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/*~hmac=e8fc3026edac2ffc3d8a84d34de4ce8e3b3b64f61279335e241189f3d5eba34c","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Sports_1_Telugu_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1651" tvg-logo="https://img.media.jio.com/tvpimages/26/67/302119_1749662981095_l_medium.jpg" group-title="Sports",Star Sports 1 Telugu | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=263c9a602f2dc0b3b7aa092f588d4cc602cc9c71c71b2e080500cbe6ab3023ca
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=263c9a602f2dc0b3b7aa092f588d4cc602cc9c71c71b2e080500cbe6ab3023ca","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=58a5b05f9d17d76f19c570064892e7c0c83086b1bd4edc781a63f95da8923c5b
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/*~hmac=58a5b05f9d17d76f19c570064892e7c0c83086b1bd4edc781a63f95da8923c5b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Telugu_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1650" tvg-logo="https://img.media.jio.com/tvpimages/13/91/302118_1749663894692_l_medium.jpg" group-title="Sports",Star Sports 1 Kannada | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=b2baaa60521d51b91d674d027f3a379584dc57b12e3816800ea397e547e370c9
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=b2baaa60521d51b91d674d027f3a379584dc57b12e3816800ea397e547e370c9","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=0a4e24e6a3987e525abbb7da91395f4e0fcaa6b0db8e3d1235225f558dce2340
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/*~hmac=0a4e24e6a3987e525abbb7da91395f4e0fcaa6b0db8e3d1235225f558dce2340","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_1_Kannada_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1122" tvg-logo="https://img.media.jio.com/tvpimages/11/37/301993_1749664589518_l_medium.jpg" group-title="Sports",Star Sports 2 Kannada | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=84a4219aeed0700bdf8a6d89ed33981a231c665bb026998d74195a108b519920
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=84a4219aeed0700bdf8a6d89ed33981a231c665bb026998d74195a108b519920","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=f73482fd56c9c1dddea48a39b5f1df5aa685b2ca9e19fc0bd3c30e3ecc5994f1
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/*~hmac=f73482fd56c9c1dddea48a39b5f1df5aa685b2ca9e19fc0bd3c30e3ecc5994f1","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports_2_Kannada_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3273" tvg-logo="https://img.media.jio.com/tvpimages/50/43/302120_1749664850896_l_medium.jpg" group-title="Sports",Star Sports 2 Tamil HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=ac48ed7aee3c875ffe854cf1b8075a05f0d135f0b5cdea921bc142b7cd6c7618
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=ac48ed7aee3c875ffe854cf1b8075a05f0d135f0b5cdea921bc142b7cd6c7618","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=5e963088dcbb6417c736d4087d4da78ba7e8fab8067562b15d8bb90a9a8f6a2c
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/*~hmac=5e963088dcbb6417c736d4087d4da78ba7e8fab8067562b15d8bb90a9a8f6a2c","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Tamil_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="2853" tvg-logo="https://img.media.jio.com/tvpimages/74/92/301561_1749664725619_l_medium.jpg" group-title="Sports",Star Sports 2 Tamil | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=0f93962134dfa4e100cd95e6d3a52c2bce4835a6acedf8d09902c1db94070343
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=0f93962134dfa4e100cd95e6d3a52c2bce4835a6acedf8d09902c1db94070343","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=74e3511ee5b4dc5b84546ffff724f00f17eafea7363b8a349425f1444e05287c
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/StarSports2Tamil_BTS/WDVLive/*~hmac=74e3511ee5b4dc5b84546ffff724f00f17eafea7363b8a349425f1444e05287c","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Tamil_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3274" tvg-logo="https://img.media.jio.com/tvpimages/84/67/302121_1749664974599_l_medium.jpg" group-title="Sports",Star Sports 2 Telugu HD | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=05fb5a55a5d2631bf058129351953207bbd2e1c727dbad1bbe0974cfb235259b
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=05fb5a55a5d2631bf058129351953207bbd2e1c727dbad1bbe0974cfb235259b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=dd1b1dc7c43745b039371763d0677917c0ff3c6b78c7525587858bffdb34a69b
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/*~hmac=dd1b1dc7c43745b039371763d0677917c0ff3c6b78c7525587858bffdb34a69b","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com//bpk-tv/Star_Sports2_Telugu_HD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="2852" tvg-logo="https://img.media.jio.com/tvpimages/41/94/301562_1749665043898_l_medium.jpg" group-title="Sports",Star Sports 2 Telugu | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=44a3ef094fdc206bf31b741305499dbb4f9c37de8d95d49928c8e4701bc286f4
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=44a3ef094fdc206bf31b741305499dbb4f9c37de8d95d49928c8e4701bc286f4","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=e5c9640bbe3e32b096e8df50f1dbad269fec78aa666b9b22d9d6b2a4b24e6a24
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/StarSports2Telugu_BTS/WDVLive/*~hmac=e5c9640bbe3e32b096e8df50f1dbad269fec78aa666b9b22d9d6b2a4b24e6a24","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/StarSports2Telugu_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1998" tvg-logo="https://img.media.jio.com/tvpimages/88/40/301246_1760689454012_l_medium.jpg" group-title="Sports",Star Sports Khel | GmaxHub
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=1b7163e18c364ff67056aa5a482155cf11a19856c6ded9c0af8b2d1ee5bf4503
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046335~exp=1796067935~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=1b7163e18c364ff67056aa5a482155cf11a19856c6ded9c0af8b2d1ee5bf4503","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101819~exp=1796123419~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=9e1fbb89191daca1a1a7293bab7eca35f2474fc1a536d17ed632ab6bdd11d687
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101819~exp=1796123419~acl=/bpk-tv/StarSportsKhel_BTS/WDVLive/*~hmac=9e1fbb89191daca1a1a7293bab7eca35f2474fc1a536d17ed632ab6bdd11d687","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/StarSportsKhel_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="1999" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Raftaar_Media.png" group-title="News",Raftaar Media | GmaxHub
@@ -8223,8 +8223,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/SikhRatnavali/HLSPartner/index.m3u8
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046336~exp=1796067936~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=8d2fdb1ae4ec44924a481fa9efd99a3e437f8399bc9883cfb0c3903711adc802
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046336~exp=1796067936~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=8d2fdb1ae4ec44924a481fa9efd99a3e437f8399bc9883cfb0c3903711adc802","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101819~exp=1796123419~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=52d4cd0c5435dd4e798b5df24b7a6db79c586bc7695747d1092a8fae0383fdf1
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101819~exp=1796123419~acl=/bpk-tv/ZeeZestHD_BTS/WDVLive/*~hmac=52d4cd0c5435dd4e798b5df24b7a6db79c586bc7695747d1092a8fae0383fdf1","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeZestHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="2759" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/DD_North_East.png" group-title="Assamese",DD North East | GmaxHub
@@ -8971,8 +8971,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Indian_News_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=9dc4d7080d6cf5e710f900afc297a22ed04f8a6f711068e6b0d147fb80dde413
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046340~exp=1796067940~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=9dc4d7080d6cf5e710f900afc297a22ed04f8a6f711068e6b0d147fb80dde413","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=a750820923a0c9f97050ecd0915786f09e6ef40fa10f2cb2d0ef29dbaf5a6e98
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101823~exp=1796123423~acl=/bpk-tv/ZeeThiraiHD_BTS/WDVLive/*~hmac=a750820923a0c9f97050ecd0915786f09e6ef40fa10f2cb2d0ef29dbaf5a6e98","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/ZeeThiraiHD_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3053" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/tnpnews.png" group-title="News",TNP News | GmaxHub
@@ -10204,8 +10204,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Nation_Star_News_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=2ef86988e6c1fbae02a2de5d0ed41a6979cd40a44bd78491628a36924d760045
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046337~exp=1796067937~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=2ef86988e6c1fbae02a2de5d0ed41a6979cd40a44bd78491628a36924d760045","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=236b4599e52a426fa0e1cfe382afa3d16755b07a034e9861e41ae1e3b105656e
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101820~exp=1796123420~acl=/bpk-tv/Vijay_Super_BTS/WDVLive/*~hmac=236b4599e52a426fa0e1cfe382afa3d16755b07a034e9861e41ae1e3b105656e","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Vijay_Super_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3266" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/Vijay_Super_HD.png" group-title="Tamil",Vijay Super HD | GmaxHub
@@ -10252,8 +10252,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Vijay_Takkar_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=2697b2d6de6b5259511de95fa9b9098f17fe5fefbd212ed47f2ae1f540d41705
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046338~exp=1796067938~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=2697b2d6de6b5259511de95fa9b9098f17fe5fefbd212ed47f2ae1f540d41705","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=bf82ebd22e75c399014d573d6f46159731d85dbd800fd9ae969e657421bc0fa7
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101821~exp=1796123421~acl=/bpk-tv/Star_Movies_Select_BTS/WDVLive/*~hmac=bf82ebd22e75c399014d573d6f46159731d85dbd800fd9ae969e657421bc0fa7","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/Star_Movies_Select_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="3279" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/OM_TV.png" group-title="English",OM TV | GmaxHub
@@ -10940,8 +10940,8 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/Ten_4_Telugu_MOB/WDVLive/index.mpd
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
-#EXTVLCOPT:http-cookie=__hdnea__=st=1796046341~exp=1796067941~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=b39e28698c85966c465f5da4699db157d1104e0a76f0be773cde52ebbfb48001
-#EXTHTTP:{"Cookie":"__hdnea__=st=1796046341~exp=1796067941~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=b39e28698c85966c465f5da4699db157d1104e0a76f0be773cde52ebbfb48001","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
+#EXTVLCOPT:http-cookie=__hdnea__=st=1796101825~exp=1796123425~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=6055329600af0099ea9fe5b865be3ad9ffb9a2eb811cba0cb56cf243c89b8100
+#EXTHTTP:{"Cookie":"__hdnea__=st=1796101825~exp=1796123425~acl=/bpk-tv/SonyTen4Kan_BTS/WDVLive/*~hmac=6055329600af0099ea9fe5b865be3ad9ffb9a2eb811cba0cb56cf243c89b8100","Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://jiotvpllive.cdn.jio.com/bpk-tv/SonyTen4Kan_BTS/WDVLive/index.mpd
 
 #EXTINF:-1 tvg-id="155" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Six_HD.png" group-title="Sports",Sony Ten 5 HD | GmaxHub
@@ -12341,51 +12341,3 @@ https://jiotvmblive.cdn.jio.com/bpk-tv/ETV_Telangana_MOB/WDVLive/index.mpd
 #EXTVLCOPT:http-user-agent=GmaxHub
 #EXTHTTP:{"Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
 https://livestream.sunnxt.com/ed4c67ad957644b69361651d9101107e/ChintuTVB_IN_index.mpd
-
-#EXTINF:-1 tvg-id="4251061" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4251061_53162_MIE_ADKR_FC-APP.jpg" group-title="LIVE SPORTS | STREAMX",ENG | Mi Emirates Vs Abu Dhabi Knight Riders | GmaxHub
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#EXTVLCOPT:http-user-agent=GmaxHub
-#EXTHTTP:{"Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
-https://in-mc-vod.fancode.com/mumbai/4251061_english_hls_432a3a1af868705_1ta-di_h264/index.m3u8|User-Agent=ReactNativeVideo/9.11.1 (Linux;Android 13) AndroidXMedia3/1.6.1&Referer=https://fancode.com/
-
-#EXTINF:-1 tvg-id="northeast-united-fc-vs-punjab-fc---30-nov-2026--eng----mg-indian-super-league-2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg" group-title="LIVE SPORTS | STREAMX",NorthEast United FC vs Punjab FC - 30 Nov 2026 [ENG] - MG Indian Super League 2026-27 | GmaxHub
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#EXTVLCOPT:http-user-agent=GmaxHub
-#EXTHTTP:{"Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
-https://sonyeventsglobal.akamaized.net/hls/live/2120304/Footlive3011/ENG/std_lrh-800300010.m3u8?hdnea=exp=1796097161~acl=/*~id=43895264628985182080007488330638~hmac=1473690eb53031c9c458c8c628412f2ebfc43b73616bd76047f085094a967ddd
-
-#EXTINF:-1 tvg-id="northeast-united-fc-vs-punjab-fc---30-nov-2026--hin----mg-indian-super-league-2026-27" tvg-logo="https://origin-staticv2.sonyliv.com/videoasset_images/manage_file/1000029522/1795034422000879_ISL26_NorthEast_United_FC_vs_Punjab_landscape_thumb.jpg" group-title="LIVE SPORTS | STREAMX",NorthEast United FC vs Punjab FC - 30 Nov 2026 [HIN] - MG Indian Super League 2026-27 | GmaxHub
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#EXTVLCOPT:http-user-agent=GmaxHub
-#EXTHTTP:{"Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
-https://sonyeventsglobal.akamaized.net/hls/live/2120302/Footlive3011/HIN/std_lrh-800300010.m3u8?hdnea=exp=1796097161~acl=/*~id=43895264628985182080007488330638~hmac=1473690eb53031c9c458c8c628412f2ebfc43b73616bd76047f085094a967ddd
-
-#EXTINF:-1 tvg-id="B0HNT8C44F" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.9709451a-fc3a-48e6-806f-3f3012f37e65/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE SPORTS | STREAMX",The Morning Drive | GmaxHub
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=e14535ab02e4065cc846047f1feee48d:a51c5c164f9a6b0ae751afeec7f85052
-#EXTVLCOPT:http-user-agent=GmaxHub
-#EXTHTTP:{"Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
-https://hls-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/vax19ewjes/out/v1/f077d112d47e4a899664fa27031ba9fa/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HK7K354H" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.f0eff064-69be-4286-9d22-7a768b6f55e0/4/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/a-f/freewithads/logos/channels-logo-white.png%7C0,0,1920,1080+0,0,1920,1080+1578,847,263,156_kv053498f62d21803ffcbf28da234cfe9f_SX624_FMjpg_.jpeg" group-title="LIVE SPORTS | STREAMX",Triton Poker Series Cyprus-$75K PLO 6-Handed | GmaxHub
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=0bd0136d2728be3d6506cfe054a3fd59:27ae4995704be63440c0dcb001b2abbd
-#EXTVLCOPT:http-user-agent=GmaxHub
-#EXTHTTP:{"Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
-https://dash-ott.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/znpxp4vhyl/out/v1/2a14edb0fa434870a70679d37f5f013c/cenc.mpd
-
-#EXTINF:-1 tvg-id="B0HSB34X4S" tvg-logo="https://images-na.ssl-images-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/S/le-target-images-prod/amzn1.dv.gti.3b0a66dd-90db-4a9d-ac02-9bf1600ca3e9/2/BOXART-16X9/en-US._UR1920,1080_CLs%7C1920,1080%7C/G/bundle/BottomRightCardGradient16x9.png,/G/01/digital/video/merch/subs/benefit-id/s-z/willowtv/logos/channels-logo-white-stacked.png%7C0,0,1920,1080+0,0,1920,1080+1724,885,117,117_kvebed36e78eaa0330f200bb6045a52aca_SX624_FMjpg_.jpeg" group-title="LIVE SPORTS | STREAMX",International League T20 2026 - 13th Match - Abu Dhabi Knight Riders vs Mi Emirates | GmaxHub
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=7b77922064cbf2fd7bfd04485096a79b:6fbe6b06db70ac74342d78fa231ce9d5
-#EXTVLCOPT:http-user-agent=GmaxHub
-#EXTHTTP:{"Origin":"https://www.jiotv.com/","Referer":"https://www.jiotv.com/"}
-https://hls-ott.bia-cf.live.pv-cdn.net/pdx-nitro/live/clients/dash/enc/pmsdyytxdo/out/v1/75de9f2b0eca4126841e37a79de349d9/cenc.mpd
